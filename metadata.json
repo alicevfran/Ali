@@ -1,0 +1,9 @@
+{
+  "name": "Aklında Tut",
+  "description": "Alzheimer hastaları ve yoğun bireyler için kişisel asistan, ilişki takipçisi ve güvenlik uygulaması.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
